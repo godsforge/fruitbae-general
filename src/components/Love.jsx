@@ -1,4 +1,4 @@
-/* LOVED IN KARUR — Google reviews.
+/* LOVED BY OUR CUSTOMERS — Google reviews.
    Scroll: the score card lifts in and counts up (stars fill, bars grow),
    the topics pop on like bubbles in a soda. */
 import { useRef } from 'react';
@@ -43,7 +43,7 @@ export default function Love() {
     <section ref={sec} className={'love' + edge.cls} id="love" style={edge.style}>
       <div className="wrap love__grid">
         <div className="love__score">
-          <p className="eyebrow">Loved in Karur</p>
+          <p className="eyebrow">Loved by our customers</p>
           <div className="score"><b className="count" data-to="4.6" data-dec="1">4.6</b><span>/5</span></div>
           <div className="stars" style={{ '--r': 4.6 }} aria-label="Rated 4.6 out of 5"><span>★★★★★</span><span className="stars__fill">★★★★★</span></div>
           <p className="love__meta"><b className="count" data-to="885">885</b>+ Google reviews</p>

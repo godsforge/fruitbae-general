@@ -43,7 +43,7 @@ export default function Menu() {
         <div className="menu__head">
           <p className="eyebrow">Beyond the glass</p>
           <h2 className="h2">Sweet, cold &amp; <em>made to share.</em></h2>
-          <p className="lead">Faloodas, sundaes, smoothie bowls, waffles and comfort bites — the things Karur keeps coming back for.</p>
+          <p className="lead">Faloodas, sundaes, smoothie bowls, waffles and comfort bites — the things our regulars keep coming back for.</p>
         </div>
         <div className="bento">
           {TILES.map(t => (

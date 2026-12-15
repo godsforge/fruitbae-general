@@ -17,7 +17,7 @@ export const TRANS = {
   story:    { c1: '#ffad3b', c2: '#f2700f', fruit: ['orange-slice', 'orange', 'mint'],          label: 'Our Crush' },
   menu:     { c1: '#ffd25e', c2: '#f29a12', fruit: ['mango', 'pineapple', 'strawberries'],      label: 'Menu' },
   icecream: { c1: '#ffc6d6', c2: '#ef6a92', fruit: ['strawberry', 'cherry', 'cherries'],        label: 'Ice Cream' },
-  love:     { c1: '#ff8fa6', c2: '#d8325a', fruit: ['pomegranate', 'cherries', 'strawberry'],   label: 'Loved in Karur' },
+  love:     { c1: '#ff8fa6', c2: '#d8325a', fruit: ['pomegranate', 'cherries', 'strawberry'],   label: 'Loved by our customers' },
   visit:    { c1: '#b8e06a', c2: '#4f9f3a', fruit: ['kiwi', 'lime', 'mint'],                    label: 'Visit us' },
   finale:   { c1: '#f97bb7', c2: '#ec2a8b', fruit: ['grapes', 'cherry', 'orange-slice'],        label: 'Crush to Drink' }
 };

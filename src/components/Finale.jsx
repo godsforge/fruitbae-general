@@ -22,7 +22,7 @@ export function Finale() {
     <section ref={sec} className={'finale' + edge.cls} id="finale" style={edge.style}>
       <FruitRain className="finale__rain" />
       <h2 className="finale__title"><span>Crush</span><span>to</span><span>Drink.</span></h2>
-      <p className="finale__sub">Come thirsty. Leave happy. Fruitbae, MG Salai, Karur.</p>
+      <p className="finale__sub">Come thirsty. Leave happy. Fruitbae.</p>
       <a className="btn btn--light btn--lg" {...ORDER_PROPS}>Order your crush</a>
     </section>
   );
