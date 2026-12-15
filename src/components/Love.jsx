@@ -53,7 +53,7 @@ export default function Love() {
         </div>
         <div className="love__topics">
           <h2 className="h2">What people<br /><em>talk about.</em></h2>
-          <p className="lead">Topics that pop up most in Fruitbae Karur's Google reviews.</p>
+          <p className="lead">Topics that pop up most in Fruitbae's Google reviews.</p>
           <ul className="topics">
             {TOPICS.map(([img, label, n]) => <li key={label}><img src={EL(img)} alt="" />{label} <small>{n}</small></li>)}
           </ul>

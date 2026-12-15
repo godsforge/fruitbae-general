@@ -27,13 +27,13 @@ export default function Nav({ menuOpen, setMenuOpen }) {
     <header className={'nav' + (scrolled ? ' scrolled' : '')} id="nav">
       <a href="#home" className="nav__brand" aria-label="Fruitbae home">
         <img src="assets/img/logo.webp" alt="Fruitbae logo" width="44" height="44" />
-        <span>FRUITBAE<sup>®</sup><small>Karur</small></span>
+        <span>FRUITBAE<sup>®</sup></span>
       </a>
       <nav className={'nav__links' + (menuOpen ? ' open' : '')} aria-label="Main">
         {NAV.map(([id, label]) => <a key={id} href={'#' + id} className={active === id ? 'is-active' : undefined}>{label}</a>)}
       </nav>
       <div className="nav__actions">
-        <a className="icon-btn" href={'tel:' + PHONE} aria-label="Call Fruitbae Karur"><PhoneIcon /></a>
+        <a className="icon-btn" href={'tel:' + PHONE} aria-label="Call Fruitbae"><PhoneIcon /></a>
         <a className="btn btn--light" {...ORDER_PROPS}>Order Online</a>
         <button className="burger" aria-label="Open menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(o => !o)}><span /><span /></button>
       </div>

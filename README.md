@@ -1,4 +1,4 @@
-# Fruitbae Karur — website (React + Vite)
+# Fruitbae — website (React + Vite)
 
 ## Run it
 ```

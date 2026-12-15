@@ -25,7 +25,7 @@ const RING = [
   ['pomegranate', 1.16, .02, 'clamp(60px,6vw,96px)', 60, 8, 86],
   ['mint', 0, -1.18, 'clamp(40px,4vw,64px)', -30, 0, 93, 1]
 ];
-const WORD = 'FRUITBAE · KARUR · CRUSH TO DRINK · ';
+const WORD = 'FRUITBAE · CRUSH TO DRINK · ';
 const CLIP = 'M72 40 L72 94 L86.6 680.5 A173.4 69.5 0 0 0 433.4 680.5 L448 94 L448 40 Z';
 
 export default function Loader({ onReveal }) {
@@ -144,7 +144,7 @@ export default function Loader({ onReveal }) {
 
       <div className="jw__brand">
         <img src="assets/img/logo.webp" alt="" width="52" height="52" />
-        <div><b>FRUITBAE<sup>®</sup> · Karur</b><span ref={ref('msg')}>Picking the ripest watermelon…</span></div>
+        <div><b>FRUITBAE<sup>®</sup></b><span ref={ref('msg')}>Picking the ripest watermelon…</span></div>
       </div>
 
       <div className="jw__meter" aria-hidden="true">

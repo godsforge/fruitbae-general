@@ -1,5 +1,5 @@
 /* =========================================================
-   FRUITBAE KARUR — interactions
+   FRUITBAE — interactions
    ========================================================= */
 (() => {
   'use strict';
@@ -71,7 +71,7 @@
     // glass
     const g = document.createElement('div');
     g.className = 'glass';
-    g.innerHTML = `<img class="glass__img${s.wide ? ' is-wide' : ''}" src="${s.glass}" alt="${s.name} — Fruitbae Karur"><span class="glass__shine"></span>`;
+    g.innerHTML = `<img class="glass__img${s.wide ? ' is-wide' : ''}" src="${s.glass}" alt="${s.name} — Fruitbae"><span class="glass__shine"></span>`;
     glassesEl.appendChild(g);
   });
 

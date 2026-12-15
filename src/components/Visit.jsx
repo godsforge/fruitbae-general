@@ -31,7 +31,7 @@ export default function Visit() {
       <div className="wrap visit__grid">
         <div className="visit__card">
           <img className="visit__logo" src="assets/img/logo.webp" alt="Fruitbae — Crush to Drink" />
-          <h2 className="h2">FRUITBAE<sup>®</sup> | <em>Karur</em></h2>
+          <h2 className="h2">FRUITBAE<sup>®</sup></h2>
           <p className="visit__type">Dessert restaurant · Juice bar</p>
           <ul className="info">
             <li><PinIcon /><div><b>Address</b><span>Valli's Corner, No: 210A/7, Mahatma Gandhi Salai, North, Karur, Tamil Nadu 639002</span></div></li>
@@ -45,7 +45,7 @@ export default function Visit() {
           </div>
         </div>
         <div className="visit__map">
-          <iframe title="Fruitbae Karur on Google Maps" src={MAP_EMBED} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+          <iframe title="Fruitbae on Google Maps" src={MAP_EMBED} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
           {/* Fruitbae pin: logo in a brand-pink marker, bobbing, with a pulse ripple on the spot */}
           <span className="visit__spot" aria-hidden="true"><i /><i /></span>
           <span className="visit__pin" aria-hidden="true"><img src="assets/img/logo.webp" alt="" /></span>

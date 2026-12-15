@@ -46,7 +46,7 @@ export function Footer() {
       <div className="wrap">
         <div className="foot__grid">
           <div className="foot__col foot__brandcol">
-            <a href="#home" className="nav__brand"><img src="assets/img/logo.webp" alt="Fruitbae logo" width="48" height="48" /><span>FRUITBAE<sup>®</sup><small>Karur</small></span></a>
+            <a href="#home" className="nav__brand"><img src="assets/img/logo.webp" alt="Fruitbae logo" width="48" height="48" /><span>FRUITBAE<sup>®</sup></span></a>
             <p className="foot__blurb">Fresh-crushed juices, faloodas, sundaes and scoops — poured to order at Valli's Corner, MG Salai.</p>
             <div className="foot__cta">
               <a className="btn btn--brand btn--sm" {...ORDER_PROPS}>Order online</a>
@@ -79,7 +79,7 @@ export function Footer() {
         </div>
         <p className="foot__mark" aria-hidden="true">{'FRUITBAE'.split('').map((c, i) => <span key={i}>{c}</span>)}</p>
         <div className="foot__bar">
-          <p>© {new Date().getFullYear()} Fruitbae Karur. Crush to Drink.</p>
+          <p>© {new Date().getFullYear()} Fruitbae. Crush to Drink.</p>
           <p>Dessert restaurant · Juice bar</p>
           <a href="#home" className="foot__top">Back to top <span aria-hidden="true">↑</span></a>
         </div>

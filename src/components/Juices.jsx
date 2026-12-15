@@ -133,7 +133,7 @@ export default function Juices() {
           <div className="juices__head">
             <p className="eyebrow">The juice bar</p>
             <h2 className="h2">Pick your <em>crush.</em></h2>
-            <p className="lead">Every glass poured fresh at Fruitbae Karur. Tap a juice to watch it poured into a 3D glass.</p>
+            <p className="lead">Every glass poured fresh at Fruitbae. Tap a juice to watch it poured into a 3D glass.</p>
           </div>
         </div>
         {ROWS.map((row, r) => (

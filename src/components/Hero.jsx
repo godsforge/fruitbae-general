@@ -195,7 +195,7 @@ export default function Hero({ started }) {
         <div className="glasses">
           {SLIDES.map((sl, i) => (
             <div key={i} className={'glass' + (i === idx ? ' is-active' : i === prev ? ' is-leaving' : '')}>
-              <img className={'glass__img' + (sl.wide ? ' is-wide' : '')} src={sl.glass} alt={`${sl.name} — Fruitbae Karur`} />
+              <img className={'glass__img' + (sl.wide ? ' is-wide' : '')} src={sl.glass} alt={`${sl.name} — Fruitbae`} />
               <span className="glass__shine" />
             </div>
           ))}
@@ -213,7 +213,7 @@ export default function Hero({ started }) {
         <div className="badge" aria-hidden="true">
           <svg viewBox="0 0 200 200" className="badge__ring">
             <defs><path id="circ" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0" /></defs>
-            <text><textPath href="#circ" textLength="462" lengthAdjust="spacing">REAL FRUIT • CRUSH TO DRINK • FRUITBAE KARUR •</textPath></text>
+            <text><textPath href="#circ" textLength="462" lengthAdjust="spacing">REAL FRUIT • CRUSH TO DRINK • FRUITBAE •</textPath></text>
           </svg>
           <span className="badge__num">100%</span>
         </div>

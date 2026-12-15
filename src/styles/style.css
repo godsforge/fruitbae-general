@@ -1,5 +1,5 @@
 /* =========================================================
-   FRUITBAE KARUR — Crush to Drink
+   FRUITBAE — Crush to Drink
    ========================================================= */
 @property --bg1   { syntax: '<color>'; inherits: true; initial-value: #ff6b88; }
 @property --bg2   { syntax: '<color>'; inherits: true; initial-value: #e8355a; }
